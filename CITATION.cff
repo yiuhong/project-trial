@@ -6,8 +6,8 @@ type: software
 title: "Project Trial: A library of gamified psychological tasks"
 version: 0.1.0
 date-released: "2026-11-17"
-url: "https://yiuhong.github.io/task-library/"
-repository-code: "https://github.com/yiuhong/task-library"
+url: "https://yiuhong.github.io/project-trial/"
+repository-code: "https://github.com/yiuhong/project-trial"
 license: CC-BY-4.0
 authors:
   - family-names: Ko

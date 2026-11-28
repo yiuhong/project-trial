@@ -1,5 +1,5 @@
 {
-  "name": "task-library",
+  "name": "project-trial",
   "private": true,
   "description": "Rebuild assets/tailwind.css. Task pages load that sheet with a plain link and do not run this package.",
   "scripts": {

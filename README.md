@@ -1,5 +1,5 @@
 <p>
-  <a href="https://yiuhong.github.io/task-library/">
+  <a href="https://yiuhong.github.io/project-trial/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/project-trial-wordmark-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/project-trial-wordmark.svg">
@@ -10,9 +10,9 @@
 
 Gamified cognitive and behavioral tasks you can run in the browser.
 
-Public hub: [https://yiuhong.github.io/task-library/](https://yiuhong.github.io/task-library/)
+Public hub: [https://yiuhong.github.io/project-trial/](https://yiuhong.github.io/project-trial/)
 
-Project Trial is Yiu Hong Ko’s browser collection of attention, perception, and reaction-time tasks. The GitHub repository stays named `task-library`.
+Project Trial is Yiu Hong Ko’s browser collection of attention, perception, and reaction-time tasks.
 
 Cite the library from [Cite & reuse](cite.html). The license table is on [Licenses](license.html). Teaching content is CC BY 4.0 ([LICENSE](LICENSE)). Source code is MIT ([LICENSE-CODE](LICENSE-CODE)). Release notes: [CHANGELOG.md](CHANGELOG.md).
 
