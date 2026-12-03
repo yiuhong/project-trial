@@ -105,8 +105,12 @@
             text: meta.updatedDisplay
         }));
 
+        var copyright = el("p", { class: "stage-foot-copy" });
+        copyright.appendChild(document.createTextNode("© " + meta.year + " " + meta.author));
+
         var footer = el("footer", { class: "stage-foot", id: "footer" });
         footer.appendChild(links);
+        footer.appendChild(copyright);
         footer.appendChild(el("p", {
             class: "stage-foot-note",
             text: "Runs in the browser · saved on this device · nothing uploaded"
