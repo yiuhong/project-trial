@@ -35,6 +35,13 @@
     text-transform: uppercase;
 }
 
+.stage-foot-copy {
+    margin: 0.1rem 0 0;
+    color: #475569;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+}
+
 .stage-foot-pair {
     display: inline-flex;
     align-items: center;

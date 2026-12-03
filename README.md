@@ -14,6 +14,8 @@ Public hub: [https://yiuhong.github.io/project-trial/](https://yiuhong.github.io
 
 Project Trial is Yiu Hong Ko’s browser collection of attention, perception, and reaction-time tasks.
 
+© 2026 Yiu Hong Ko
+
 Cite the library from [Cite & reuse](cite.html). The license table is on [Licenses](license.html). Teaching content is CC BY 4.0 ([LICENSE](LICENSE)). Source code is MIT ([LICENSE-CODE](LICENSE-CODE)). Release notes: [CHANGELOG.md](CHANGELOG.md).
 
 ## Package conventions
