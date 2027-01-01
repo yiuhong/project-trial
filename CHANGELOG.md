@@ -4,6 +4,7 @@ Version numbers for Project Trial start at 0.1.0. There is no earlier release an
 
 ## Unreleased
 
+- The saved-app and home-screen icons drop the outer tile outline. The reticle stays, now in the wordmark cyan `#22d3ee` on white. The browser-tab favicon stays black on white with the tile outline. The public version stays 0.1.0.
 - Project Trial uses its own icon, cropped from the square reticle that sits over the i in the homepage wordmark. The mark stays black on white. Browser tabs, the Apple touch icon, and a saved home-screen app use that icon. Pages link `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, and a web app manifest with 192×192 and 512×512 icons, including maskable versions. The public version stays 0.1.0.
 - About these demos adds a colophon and a short history. The colophon says Yiu Hong Ko is the author and reviews all content before it goes live, and that AI assisted the implementation. The history is the first commit and first GitHub Pages build on 21 May 2026, the hub name Project Trial on 2 November 2026, version 0.1.0 on 17 November 2026, and the repository rename from task-library to project-trial on 28 November 2026. The page links this file and the commit history. There is no GitHub Release. The public version stays 0.1.0.
 - The footer shows © 2026 Yiu Hong Ko with the existing license links. The README and LICENSE carry the same copyright. The Licenses page notes that these licenses cover this implementation, not classic task or paradigm designs. The public version stays 0.1.0.
