@@ -7,12 +7,14 @@
   tablet sandwich, and the phone grid all follow that count.
 
   Landing:
-    wide   (>= 1080px)  centre wordmark, device-check card, area tiles on an ellipse
-    tablet (700–1079)   two tiles, centre (with the device-check card), remaining tiles
-    phone  (< 700)      centre first, including the device-check card, then a two-column stage grid
+    wide   (>= 1080px)  centre wordmark, device-check card, area tiles on an ellipse, Install app in the top-right
+    tablet (700–1079)   two tiles, centre (with the device-check card), Install app, remaining tiles
+    phone  (< 700)      centre first, including the device-check card, then Install app, then a two-column stage grid
 
   The device-check card lives in .stage-center. It is not a .trial-hub-section
   and not a .trial-hub-card, so it never becomes an area tile or a task.
+  Install app is a hub utility on the same landing view. It stays hidden
+  until the browser can install, or until Safari needs the short instruction.
 */
 
 html.js #task-hub-source {
@@ -225,6 +227,38 @@ html.js #task-hub-source {
 .stage-device:focus-visible {
     outline: 2px solid #fff;
     outline-offset: 3px;
+}
+
+/* Author display rules are more specific than the hidden attribute. */
+.stage-install[hidden],
+.stage-install-help[hidden] {
+    display: none !important;
+}
+
+.stage-install-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.stage-install-wrap:has(.stage-install[hidden]):has(.stage-install-help[hidden]) {
+    display: none;
+}
+
+.stage-install {
+    margin: 0;
+}
+
+.stage-install-help {
+    margin: 0;
+    max-width: 26rem;
+    color: var(--trial-muted);
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1.35;
+    text-align: center;
+    text-wrap: balance;
 }
 
 .stage-ring {
@@ -569,6 +603,11 @@ a.trial-task-play {
         padding: 0.35rem 0.5rem 0.55rem;
     }
 
+    .stage-install-wrap {
+        grid-column: 1 / -1;
+        order: var(--split, 2);
+    }
+
     .stage-title img {
         width: min(100%, 26rem);
     }
@@ -698,6 +737,21 @@ a.trial-task-play {
         width: 100%;
         margin-top: 0.45rem;
         padding: 0.4rem 0.65rem 0.42rem 0.6rem;
+    }
+
+    html.js .stage-install-wrap {
+        position: absolute;
+        z-index: 4;
+        top: 0;
+        right: 0;
+        align-items: flex-end;
+        max-width: 16.5rem;
+    }
+
+    html.js .stage-install-help {
+        font-size: 0.7rem;
+        line-height: 1.3;
+        text-align: right;
     }
 
     @container stage (max-height: 48rem) {

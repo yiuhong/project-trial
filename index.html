@@ -25,6 +25,15 @@
         </style>
     </noscript>
     <link rel="stylesheet" href="assets/site-footer.css" data-site-footer-css>
+    <script>
+        window.__trialDeferredInstall = null;
+        window.addEventListener("beforeinstallprompt", function (event) {
+            event.preventDefault();
+            window.__trialDeferredInstall = event;
+            window.dispatchEvent(new Event("trial-installavailable"));
+        });
+    </script>
+    <script src="assets/hub-install.js"></script>
 </head>
 <body class="trial-app trial-hub select-none">
 
@@ -52,6 +61,11 @@
                     <span class="stage-device-blurb">Check whether this browser is steady enough for timed trials.</span>
                 </a>
             </header>
+            <!-- Landing utility. Kept off the desktop orbit so the area tiles stay clear. -->
+            <div class="stage-install-wrap">
+                <button type="button" class="trial-btn trial-btn-ghost stage-install" id="stage-install" hidden>Install app</button>
+                <p class="stage-install-help" id="stage-install-help" hidden></p>
+            </div>
             <div class="stage-ring" id="stage-ring" role="group" aria-label="Areas"></div>
         </div>
 
