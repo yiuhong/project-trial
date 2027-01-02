@@ -799,6 +799,20 @@ a.trial-task-play {
         }
     }
 
+    /* Tall portrait windows still use the orbit, but --ry would otherwise
+       grow with the map and pin the top and bottom tiles to the edges.
+       Cap the vertical radius so those tiles sit in a compact group
+       around the wordmark, with the same kind of gap as the landscape
+       orbit. Side tiles keep --rx. */
+    @media (orientation: portrait) {
+        html.js .stage-ring {
+            --ry: min(
+                calc(50cqh - var(--tile-h) / 2 - 18px),
+                calc(10.75rem + var(--tile-h) / 2 + 1.75rem)
+            );
+        }
+    }
+
     html.js .stage-title img {
         width: min(100%, 21rem);
     }
