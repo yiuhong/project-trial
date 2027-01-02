@@ -4,6 +4,7 @@ Version numbers for Project Trial start at 0.1.0. There is no earlier release an
 
 ## Unreleased
 
+- The shared footer keeps the About Yiu Hong link and drops the second personal-site link labeled Yiu Hong Ko. The copyright line still reads © 2026 Yiu Hong Ko. The public version stays 0.1.0.
 - The saved-app, home-screen, and browser-tab icons use the site background `#0f172a` and the wordmark cyan reticle `#22d3ee`, without the outer tile outline. The web app manifest background and theme colors match that dark background. The public version stays 0.1.0.
 - On a tall desktop window, the homepage area tiles stay in a compact orbit around the wordmark. Attention and Memory no longer sit on the top and bottom edges. Landscape desktop, and the phone and tablet layouts, are unchanged. The public version stays 0.1.0.
 - The hub landing on `index.html` has an Install app button. On a phone or tablet it sits under the Device check card. On the desktop orbit it sits in the top-right, clear of the area tiles. Chrome and Edge show it after the browser offers install, and the button opens that prompt. iPhone, iPad, and Safari on Mac show the button, then the short Share or File instruction. Firefox on the desktop keeps the button hidden. The button also stays hidden when the page is already running as the installed app. The existing web app manifest already has the name, start URL, standalone display, and 192 and 512 icons, so it is unchanged. The public version stays 0.1.0.

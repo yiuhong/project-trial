@@ -66,10 +66,6 @@
             rel: "author noopener noreferrer",
             target: "_blank"
         }));
-        add(link(meta.personalSite, meta.author, {
-            rel: "author noopener noreferrer",
-            target: "_blank"
-        }));
         add(link("mailto:" + meta.email, meta.email, { class: "trial-more stage-foot-mail" }));
         add(link(meta.orcid, "ORCID", {
             "aria-label": "ORCID iD " + meta.orcidId,
